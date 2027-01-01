@@ -10,3 +10,6 @@ partials
 worker.js
 wrangler.jsonc
 test
+
+.wrangler
+node_modules
